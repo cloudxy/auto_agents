@@ -5,7 +5,7 @@
 
 # ===== Stage 1: 前端构建（shared dist → admin + official，Vite 产物在各自 build/）=====
 # Node 24 LTS（与根 .nvmrc、CI 一致；Node 20 已于 2026-04-30 停止维护）
-FROM node:24 AS frontend-builder
+FROM node:25 AS frontend-builder
 
 WORKDIR /build
 COPY package.json package-lock.json ./
